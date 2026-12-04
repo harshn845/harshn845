@@ -26,7 +26,7 @@
 class HarshNagar:
     def __init__(self):
         self.role      = "Backend Developer & AI Enthusiast"
-        self.education = "B.Tech CSE, CGC University Mohali (CGPA 8.02)"
+        self.education = "B.Tech CSE, CGC University Mohali (CGPA 8.10)"
         self.languages = ["Python", "Java", "SQL", "C++"]
         self.currently = "Contributing to Vync, a startup social media platform"
         self.focus     = ["Backend Systems", "REST APIs", "AI / LLM Apps", "Computer Vision"]
