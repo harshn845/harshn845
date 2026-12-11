@@ -126,9 +126,10 @@ class HarshNagar:
 
 - 🧩 Solved **100+ Data Structures & Algorithms** problems
 - 💡 Participated in college hackathons and collaborative software development events
-- 🎓 **Foundation Course on AI Readiness**: IICT & AI Skills House with Google and YouTube
+- 🎓 **Specialization Course on AI Readiness**: IICT & AI Skills House with Google and YouTube
 - 🥇 **Young Turks (Certificate of Merit)**: HCLTech & Naukri Campus
-- 🤖 **Claude Code in Action**: Anthropic
+- 🤖 **AI Fluency, Claude Code in Action**: Anthropic
+- 🍉 **AI Agents**: Hugging Face
 - 🗄️ **MySQL**: Kaggle
 
 ---
