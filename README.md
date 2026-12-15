@@ -129,6 +129,7 @@ class HarshNagar:
 - 🎓 **Specialization Course on AI Readiness**: IICT & AI Skills House with Google and YouTube
 - 🥇 **Young Turks (Certificate of Merit)**: HCLTech & Naukri Campus
 - 🤖 **AI Fluency, Claude Code in Action**: Anthropic
+- 🎈 **Build with Codex**: OpenAI & GeeksforGeeks
 - 🍉 **AI Agents**: Hugging Face
 - 🗄️ **MySQL**: Kaggle
 
