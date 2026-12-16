@@ -1,6 +1,3 @@
-<!-- 🔧 BEFORE YOU PASTE: replace every  harshn845  with your real GitHub username,
-     and fix the LinkedIn / repo links marked with TODO. -->
-
 <!-- ═══════════════ HEADER ═══════════════ -->
 <div align="center">
 
