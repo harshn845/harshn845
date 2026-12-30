@@ -26,7 +26,7 @@ class HarshNagar:
         self.location  = "Haridwar, Uttarakhand, India"
         self.education = "B.Tech CSE, CGC University Mohali (CGPA 8.10)"
         self.languages = ["Python", "Java", "SQL", "C++", "Go (working knowledge)"]
-        self.currently = "Co-building a new product with a partner in Spain"
+        self.currently = "Co-building a new product with a partner in Colombia"
         self.focus     = ["Backend Systems", "REST APIs", "AI / LLM Apps", "Computer Vision"]
         self.fun_fact  = "Solved 100+ DSA problems and still debugging with print statements 😄"
 
